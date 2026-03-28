@@ -1,0 +1,17 @@
+{
+  "input_rows": 1,
+  "accepted_rows": 0,
+  "rejected_rows": 1,
+  "train_rows": 0,
+  "validation_rows": 0,
+  "sample_rate": 16000,
+  "target_format": "wav",
+  "mean_duration_seconds": 0.0,
+  "median_duration_seconds": 0.0,
+  "mean_transcript_chars": 0.0,
+  "rejection_breakdown": {
+    "missing_audio_path": 1,
+    "audio_not_downloaded": 1,
+    "alignment_too_many_words_for_duration": 1
+  }
+}
